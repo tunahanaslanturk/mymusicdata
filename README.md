@@ -10,3 +10,5 @@ Also I will add more comparisons if Spotify gives that specific datas between my
 # Plans on my hypothesis
 - Correlation analysis across available numerical track features
 - Resampling/shuffling and hypothesis testing to evaluate differences between the playlists
+
+ Research Question
